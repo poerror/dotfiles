@@ -9,6 +9,10 @@ Lean setup for macOS (Apple Silicon): zsh without a framework, starship, fzf, zo
 
 Any existing file that is not already a link is first moved aside as `<name>.bak`.
 
+## macOS defaults
+
+`macos/defaults.sh` sets a few developer-friendly system defaults: no autocorrect or automatic capitalization, hidden files and all file extensions shown in Finder, new Finder windows opening the home folder, no `.DS_Store` files on network and USB volumes, and screenshots saved to `~/Screenshots`. Run it on its own or with `./install.sh --macos`. It needs no sudo, and the text settings take full effect after logging out and back in.
+
 ## Update the Brewfile
 
 Run `brew bundle dump --file=~/dotfiles/Brewfile --force` and commit the change.

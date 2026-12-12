@@ -19,6 +19,10 @@ link claude/CLAUDE.md      .claude/CLAUDE.md
 link claude/settings.json  .claude/settings.json
 chmod 600 "$DOT/ssh/config"
 
-if [[ "${1:-}" == "--brew" ]]; then
-  brew bundle --file="$DOT/Brewfile"
-fi
+for arg in "$@"; do
+  case "$arg" in
+    --brew)  brew bundle --file="$DOT/Brewfile" ;;
+    --macos) "$DOT/macos/defaults.sh" ;;
+    *)       echo "unknown option: $arg" >&2; exit 1 ;;
+  esac
+done
