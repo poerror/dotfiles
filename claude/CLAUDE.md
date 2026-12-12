@@ -6,3 +6,4 @@
 - Commits are signed with an SSH key (gpg.format ssh, ~/.ssh/id_ed25519.pub); never disable signing.
 - Always ask before committing and pushing, and show the full commit message in that question.
 - Write files in repositories in English.
+- Documentation (README, docs, code comments, guides) is always written in English.
