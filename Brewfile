@@ -12,3 +12,7 @@ brew "zsh-syntax-highlighting"
 cask "font-jetbrains-mono-nerd-font"
 # Replacement for Docker Desktop
 cask "orbstack"
+# Open-source code editor for Microsoft Visual Studio Code
+cask "visual-studio-code"
+# Multiplayer code editor
+cask "zed"

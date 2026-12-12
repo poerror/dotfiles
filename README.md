@@ -1,6 +1,6 @@
 # dotfiles
 
-Lean setup for macOS (Apple Silicon): zsh without a framework, starship, fzf, zoxide, zsh-autosuggestions and zsh-syntax-highlighting, Homebrew and OrbStack for Docker.
+Lean setup for macOS (Apple Silicon): zsh without a framework, starship, fzf, zoxide, zsh-autosuggestions and zsh-syntax-highlighting, Homebrew, OrbStack for Docker, Zed as the main editor and VS Code as a backup for Dev Containers.
 
 ## Install on a new Mac
 
