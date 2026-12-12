@@ -1,0 +1,9 @@
+# Never commit private keys or secrets
+id_*
+!id_*.pub
+*.pem
+*.key
+known_hosts*
+allowed_signers
+.env*
+*.bak
