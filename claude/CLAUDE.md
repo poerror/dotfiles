@@ -4,5 +4,5 @@
 - Never mention AI in commit messages or PR descriptions: no `Co-Authored-By: Claude`, no "Generated with Claude Code" or similar lines.
 - Do not hard-wrap commit messages at a fixed width (e.g. 72 characters). Keep each sentence whole on one line and finish thoughts in complete sentences.
 - Commits are signed with an SSH key (gpg.format ssh, ~/.ssh/id_ed25519.pub); never disable signing.
-- Always ask before committing and pushing.
+- Always ask before committing and pushing, and show the full commit message in that question.
 - Write files in repositories in English.
