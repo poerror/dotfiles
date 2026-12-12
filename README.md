@@ -4,7 +4,7 @@ Lean setup for macOS (Apple Silicon): zsh without a framework, starship, fzf, zo
 
 ## Install on a new Mac
 
-1. Install Homebrew and clone this repo to `~/dotfiles`.
+1. Install Homebrew and clone this repo to `~/Documents/develop/dotfiles`.
 2. Run `./install.sh --brew` to link the configs into `$HOME` and install everything from the `Brewfile`.
 
 Any existing file that is not already a link is first moved aside as `<name>.bak`.
@@ -19,7 +19,7 @@ Any existing file that is not already a link is first moved aside as `<name>.bak
 
 ## Update the Brewfile
 
-Run `brew bundle dump --file=~/dotfiles/Brewfile --force` and commit the change.
+Run `brew bundle dump --file=~/Documents/develop/dotfiles/Brewfile --force` and commit the change.
 
 ## What lives where
 
