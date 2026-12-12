@@ -7,3 +7,4 @@
 - Always ask before committing and pushing, and show the full commit message in that question.
 - Write files in repositories in English.
 - Documentation (README, docs, code comments, guides) is always written in English.
+- Use Conventional Commits v1.0.0 (https://www.conventionalcommits.org/en/v1.0.0/) for commit messages: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:` and so on. When there is a Jira ticket, use its key as the scope, e.g. `feat(CLOUD-123): ...`. A repository's own existing convention takes precedence.
