@@ -13,6 +13,10 @@ Any existing file that is not already a link is first moved aside as `<name>.bak
 
 `macos/defaults.sh` sets a few developer-friendly system defaults: no autocorrect or automatic capitalization, hidden files and all file extensions shown in Finder, new Finder windows opening the home folder, no `.DS_Store` files on network and USB volumes, and screenshots saved to `~/Screenshots`. Run it on its own or with `./install.sh --macos`. It needs no sudo, and the text settings take full effect after logging out and back in.
 
+## Touch ID for sudo
+
+`macos/touchid-sudo.sh` enables Touch ID for `sudo` by creating `/etc/pam.d/sudo_local` from the system template, using only the built-in `pam_tid.so` module. That file survives macOS updates. When Touch ID is not available, for example with the lid closed on an external monitor or over SSH, `sudo` asks for the password as before. Run it on its own or with `./install.sh --touchid`; it asks for your password once to write the file.
+
 ## Update the Brewfile
 
 Run `brew bundle dump --file=~/dotfiles/Brewfile --force` and commit the change.

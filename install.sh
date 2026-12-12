@@ -21,8 +21,9 @@ chmod 600 "$DOT/ssh/config"
 
 for arg in "$@"; do
   case "$arg" in
-    --brew)  brew bundle --file="$DOT/Brewfile" ;;
-    --macos) "$DOT/macos/defaults.sh" ;;
-    *)       echo "unknown option: $arg" >&2; exit 1 ;;
+    --brew)    brew bundle --file="$DOT/Brewfile" ;;
+    --macos)   "$DOT/macos/defaults.sh" ;;
+    --touchid) "$DOT/macos/touchid-sudo.sh" ;;
+    *)         echo "unknown option: $arg" >&2; exit 1 ;;
   esac
 done
